@@ -1,456 +1,372 @@
 {
-  "updatedAt": "2026-11-29T07:09:30.588Z",
+  "updatedAt": "2026-11-29T16:53:37.914Z",
   "source": "Google News RSS",
   "method": "keyword-dictionary",
   "failedTopics": [],
   "market": {
-    "score": 51,
-    "prevScore": 35,
-    "delta": 16,
-    "bull": 22,
-    "bear": 19,
-    "neutral": 59,
-    "total": 364
+    "score": 47,
+    "prevScore": 40,
+    "delta": 7,
+    "bull": 16,
+    "bear": 23,
+    "neutral": 61,
+    "total": 391
   },
   "topics": [
     {
       "id": 1,
       "name": "AI 晶片供應鏈",
-      "count": 69,
-      "heat": 80,
-      "sentiment": 0.07,
+      "count": 75,
+      "heat": 81,
+      "sentiment": 0.06,
       "trend": "up"
     },
     {
       "id": 2,
       "name": "利率與通膨預期",
-      "count": 68,
-      "heat": 79,
-      "sentiment": 0,
+      "count": 63,
+      "heat": 68,
+      "sentiment": 0.01,
       "trend": "up"
     },
     {
       "id": 3,
       "name": "台海地緣政治",
-      "count": 29,
-      "heat": 34,
-      "sentiment": -0.21,
-      "trend": "down"
+      "count": 52,
+      "heat": 56,
+      "sentiment": -0.24,
+      "trend": "up"
     },
     {
       "id": 4,
       "name": "台股與資金面",
-      "count": 86,
+      "count": 93,
       "heat": 100,
-      "sentiment": 0.07,
+      "sentiment": 0.01,
       "trend": "up"
     },
     {
       "id": 5,
       "name": "加密貨幣",
-      "count": 67,
+      "count": 73,
       "heat": 78,
-      "sentiment": -0.09,
+      "sentiment": -0.08,
       "trend": "up"
     },
     {
       "id": 6,
       "name": "原油與黃金",
-      "count": 64,
-      "heat": 74,
-      "sentiment": 0.08,
+      "count": 56,
+      "heat": 60,
+      "sentiment": 0.03,
       "trend": "up"
     }
   ],
   "alerts": [
     {
-      "type": "danger",
+      "type": "warning",
       "icon": "fa-triangle-exclamation",
       "title": "台股與資金面主題新聞量異常增加",
-      "desc": "近 6 小時 49 則，約為前 42 小時平均的 7.3 倍"
-    },
-    {
-      "type": "danger",
-      "icon": "fa-triangle-exclamation",
-      "title": "加密貨幣主題新聞量異常增加",
-      "desc": "近 6 小時 30 則，約為前 42 小時平均的 3.2 倍"
+      "desc": "近 6 小時 29 則，約為前 42 小時平均的 2.9 倍"
     },
     {
       "type": "warning",
       "icon": "fa-triangle-exclamation",
-      "title": "AI 晶片供應鏈主題新聞量異常增加",
+      "title": "加密貨幣主題新聞量異常增加",
       "desc": "近 6 小時 25 則，約為前 42 小時平均的 2.4 倍"
-    },
-    {
-      "type": "info",
-      "icon": "fa-chart-line",
-      "title": "市場情緒溫度較昨日大幅升溫",
-      "desc": "由 35 變為 51（+16）"
     }
   ],
   "news": [
     {
-      "time": "2026-11-29T07:08:54.000Z",
-      "source": "鉅亨號",
-      "title": "趙長鵬：當前市場已接近見底階段 TomLee: 市場動盪不意味著牛市結束",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN2dUNDY0RGZheUc3QUgxYjA3LXlRSTdyX0hVX01OelJyQ3RiampsRng3S2JXT2MwTllMSUN3aE9QMUZ3cXZRcGVnWjkyenpWc1FrdHFWQzZUb1R2SDdZRzZKTm5wLXFCMFlLb0VuSmxCRHdIc1FUMDhEM010UF9fR05RUUVqczJsNUNMaUN2Zw?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "加密貨幣"
-    },
-    {
-      "time": "2026-11-29T06:46:00.000Z",
-      "source": "富聯網",
-      "title": "《台北股市》力抗外資！緊盯國家隊護盤焦點 投信上周重壓金融股",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON3Q5aWV3M2VTd3gxaTdLOVNtSlVwREVreU1JVS1JaGI1U0lid0JCZzdyS292SnlYaWtXOWQybllpYkMyaFN1ZDJJSlFlNjJwUDlSbHktcDdCTko5WFBTT3lLNHYtLXZvRGExdHowaDBPb0Zpb0Q3WDJfYWZ6NXk3MThiWmhILXNP?oc=5",
+      "time": "2026-11-29T16:48:45.000Z",
+      "source": "聚財網",
+      "title": "選舉過後的台股多空關鍵",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1XRmV5VE1aQ25TZ1hIbWdJaXhySUZQcWY3UHRsWXljMlhtbEpDdHM0b0lfaTgyZGNrQkQxX3pyWEhTSVJSLVRXZnNFNmE?oc=5",
       "sentiment": "neutral",
       "score": 0,
       "topic": "台股與資金面"
     },
     {
-      "time": "2026-11-29T06:40:41.000Z",
-      "source": "Yahoo新聞",
-      "title": "下周非農公布引爆大行情？ 金價壓力測試",
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPNE1DZWt4Z19NLWN1ZGNyQm5MclRsQzVWdVVCaHR5WDRkYmd2QmFCME03ek5iRDdrNUR4SHZfc0duZTFBcUFOSXlCWkNnYTd3cGNFY2RnWE0tZWxZZjV3dUZOSXRzR1JQbkprNWFHbzlkejlLekJkR3Fyb2VGbFhLUm5ReThkdXdjQUZha21rMTJPMVJlYkJWbnNwaF9iT3F2dmlEZURaQ2Z2R2gybl96Q042SVpGNko0TjNDeC1Ob1ZQRG50Ul80a0ROblFTZGtxNEtsU095N1Y5RFdmT2RaWkZvZ2g1R2Y4RFVDc0VULUt2MmlaVnRfa2JDTXlVSGl4dDh2X2I4RnFTRzYzMC04TFBlTGp0TUFoNlZOeFlBTmU?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
+      "time": "2026-11-29T16:30:50.000Z",
+      "source": "太報 TaiSounds",
+      "title": "台股選後績優AI反彈啟動！ 聚焦黃仁勳國會作證、台積電亞利桑那廠擴| 財經焦點",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WTGxEMTVIZjlKZHJCU19TQU1Ickl6M0tZb20xa2pBWkNBWm1fUnpMSmFXQnRIR0NKNHFJQk1PWUZrUmt3anYwcUtITkc5LWc0dV9Dc3AyWVpFd1la?oc=5",
+      "sentiment": "positive",
+      "score": 1,
+      "topic": "AI 晶片供應鏈"
+    },
+    {
+      "time": "2026-11-29T16:29:00.000Z",
+      "source": "香港經濟日報HKET",
+      "title": "PIMCO看好金價 待催化劑現或重拾升軌|香港經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxONjVYeUdkdW1zS05adkJ6MUdWQUIwVElVTVdvQXAwdWZINl9vMU4ySEExRmlkVnJqRUk3a3VZQXhjcnlWemlqU01Dd0R0M2lJcFU4TTU2NjVBdHpFQktOWDkxX1BpWGhndjU0b1p5RVFWWUtZUkRQNFdHcVgtR1M2R2ExaFpkUXdrcG5YYmlYbHRjWWRHRUlqZndMNllxaEtGT0tHQ29HUnhtZFBfSmFkTk1XeXItSHRlYkNlSFFIbnA4RGY1bzlFaUZ0bHROdDkwR1dJTFlic0dsNDQ5SmloTHJBMlJ4RnBCLTVYQTJJRUF2aTB0bDZjMTFmcExjU2d3c3Q2UTIyNFpjWk5MbkcwM2FpSFB2Ym9WY2xOdFphUl90MGZUaHB1YW92RlNIU0E?oc=5",
+      "sentiment": "positive",
+      "score": 2,
       "topic": "原油與黃金"
     },
     {
-      "time": "2026-11-29T06:40:27.000Z",
+      "time": "2026-11-29T16:25:22.000Z",
       "source": "經濟日報",
-      "title": "周末精選／選舉完了台股還會漲？專家普遍不看空...市場回歸基本面：現在適合這樣做",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kRUFLVlo4Y0h5ZWhRNkY4d3ZubTg1ZkRnOWUtVlFHQ3ZJVk1CTmVGT2czOC1oQTBaRHBpbDh0dXpmVG00OTVUcU1QV2ZBbkl0U25RWG5DaVlYZ9IBX0FVX3lxTE1TczBvM2w0YjNxOGMwdktwUWdQTVdLYVZwelRhQXJEbXJZbzU4ekRxd2l4WTNxMm91aEhWRnBnZXFQUTZVRjA5Nkp4ZDViOHY0T21mcUdSMjhENWtaTTc0?oc=5",
-      "sentiment": "positive",
-      "score": 2,
-      "topic": "台股與資金面"
-    },
-    {
-      "time": "2026-11-29T06:36:23.000Z",
-      "source": "Yahoo股市",
-      "title": "台股比打猛健樂有效！股民曝「吃不下睡不好」 釣醫師嘆：最有用的減重門診是券商",
-      "link": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxQMnJnaW5HY3kzbzBOa01iYjJLUTNTcTZCc2tsR2NEdjRBZzRzNXV0WjM3Yzl5azhvbVhTTnJiT2xkUmtrQTJFSUgzSXduN0VqdE9ROGJqQTNWcVI0Wm5iNkN6Ykc2clNhTVpGN25XMFdmM1BpN1N1SWRfSHV6b0MyNXhoMHZGUmtZVEppa2F3RDJGbmxPSDI1UDRXWThtbWJGb1N1UnhOOVh5UEN4dk9PejgxRjVHbTdVbktNQzJTX044OEp0aDRlX1B2ajRva3BiTXo5cFZoSGlhX0Q0YkZoTHJLYlBqV1hTUW16NG42S0t5cVh0TmJrNUp6cTRaZUUybDJuVFpxVE9PanUwUW9malk5ZFhRc3NqclV4WjhpY191X0pteS13TFZxQkdEeS1CUkJRUjFNOUM5NnB6aXJuSmZ3OHEycUJ6Uk80UTJZMHRqZUpPeE5NbUtteHBUMHAyZUxrVkFsRlFNeU50TkpkMmpyRkE3NEVoNnJ5UVNzSjUzeU4xZmxlWWdnZUhBLTV3b2VDekY3QnVtdVU1RHBlQkg2OV9KV05ueGFMLXAxdEJBMnU0WWRVdkI3Ym4taEFlZFNMWjJoS1BVcFV5R3pUUkpvMjdKYlJhUlZJRWZXRDlXd05kN2ZjRVVRQ3M?oc=5",
+      "title": "AI 算力需求升溫 台股科技型 ETF 交投熱",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HZ01wY0kwc3Q2aHI3elI4RDJRM1h1Xy1GNkY0MU05UDJBMm9CTWdEaHlsQmJRSHRuU2xSWlgyaTQ3QUpGQjJoU2xNdVhUZzJGd01HTEVFZDM1Z9IBX0FVX3lxTE9MbXR0MTdscmxlTkVuSnB2U25mX3hsUENuU1ZkNF9rWFNaYWlodXBDM3dHdnRkeXVEdHB2d3NTdTFWLURqZ01WNTZqSUgtVTdLUDQyQkJYeFhnRGxsMUZJ?oc=5",
       "sentiment": "neutral",
       "score": 0,
       "topic": "台股與資金面"
     },
     {
-      "time": "2026-11-29T06:32:00.000Z",
-      "source": "富聯網",
-      "title": "《大陸金融》人行祭新規 阻銀行高利吸金",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdkNmRnByU3VLMVl5eExCamVFSEdCVTB1MDFFZUxqeTY3eG9CZkpPZ1U0OXpuNGRtNnBqNmlXcXJPb1dpVDFxNEZFeFZ1ejJMaXVySHhndDJpbGtQN1dPM28tRzRMRXdndGZhMFBIaGZuVnotSkR3VkpPQmF6OURXdmRNU1ZGYWNG?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "利率與通膨預期"
-    },
-    {
-      "time": "2026-11-29T06:31:57.000Z",
-      "source": "鉅亨號",
-      "title": "下周，輝達再迎關鍵考驗",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xY3JreHE3NmlUM2pUMExoYnZ1eUFjQk5IbWMxMUdPLXlSOUdKeS1zMHNfaFFVelR4MU5JVDI5NEdfMElTc3ZYcw?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "AI 晶片供應鏈"
-    },
-    {
-      "time": "2026-11-29T06:28:55.000Z",
-      "source": "LINE TODAY",
-      "title": "下周非農公布引爆大行情？ 金價壓力測試 | CTWANT",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NbjlRWkw0cWhJbThycGVyZ0NWaC1faHlmQlQ3UU16N1ZiN1RPalRtcFZ6OVFid2hTenBZVEIwSTJGTmx3Q2xFcWs3c0phbkN4bjBxQXlB?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "利率與通膨預期"
-    },
-    {
-      "time": "2026-11-29T06:26:53.000Z",
-      "source": "Investing.com 香港 - 股市報價& 財經新聞",
-      "title": "比特幣徘徊於59,000美元附近，投資者虧損引發市場底部爭議 作者 Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yQkJ3eWg4VTBxdVpSNU5DS0lwbzJSanZqaVQzbDRwVk9fcHgtYUJ5dlNNTlpmUXJncXNZeFc4ajFoZGJ0aWI4dzN3VDQyT3g4MF9aaTk3cVBaZk16SWRHSG4tSE9FbXp3Zy1LQWc3YkU1NHM?oc=5",
-      "sentiment": "negative",
-      "score": -2,
-      "topic": "加密貨幣"
-    },
-    {
-      "time": "2026-11-29T06:25:38.000Z",
-      "source": "旺得富理財網",
-      "title": "選完變盤了？台積電ADR明明大漲、台指期意外收黑「CoWoS、ABF載板能補漲？」法人揭開盤藏2大恐怖未爆彈",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZY3ZHaENDM0hZTzJQUGVOS2pxWjY2bnpkV0Nkalp4dG5jNjg5OEhTUVZpQVM5UUtscnZ0Smg2UkNNdGg3QklCbU03YnN4UTV3WkYtNmtMSkdmVUV2RFNvemRPbW4xNDFlSEE?oc=5",
-      "sentiment": "positive",
-      "score": 2,
-      "topic": "台股與資金面"
-    },
-    {
-      "time": "2026-11-29T06:19:57.000Z",
-      "source": "TEEPR 亮新聞",
-      "title": "Anthropic股價重回83美元！台積電5億美元持股「帳面翻正」",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLcmN6U0pMczNJWk5nMHRsOE5rbkdmWkZNckF1emhGeHJZYUk0RWdMQTlyYUM0alpEcnlTcVRwVXBicmVCbC1ZVkNScjNQdl9rcGE4QkhESzFCN1ljSHhyN0FQRG4zZFBMR0gwWUpHSnJCYkVwWE1uMHotSkc?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "AI 晶片供應鏈"
-    },
-    {
-      "time": "2026-11-29T06:19:52.000Z",
-      "source": "ENN台灣電報",
-      "title": "川普力挺黃仁勳 美歐AI監管分歧牽動全球晶片布局",
-      "link": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE1Obi14dmY5YjYtdXJvVG1MSDdCbUVkbGlNMFVnNnU3am9CelYyak42d3pnRzVJME1YUXc?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "AI 晶片供應鏈"
-    },
-    {
-      "time": "2026-11-29T06:19:51.000Z",
-      "source": "ENN台灣電報",
-      "title": "川普拋收購輝達股權構想 難解監管調查與地緣政治風暴",
-      "link": "https://news.google.com/rss/articles/CBMiOkFVX3lxTFA5R3NTc1AxWVNxYWZ0Tm55Y2hhQVBZUjlKVXBzWVVQZHpFNG1Cck1lUG0tNDNzOVhjeUE?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "AI 晶片供應鏈"
-    },
-    {
-      "time": "2026-11-29T06:18:34.000Z",
-      "source": "UDN",
-      "title": "流感接種創新高、肺鏈疫苗也升溫 基層醫憂錯失防疫黃金期",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96blhmQ1BLaUh4YW40NENVNThmRWQySHJlNWdHVHNzc1R0czcwXzZndllLMzY0S2xOcWJRaWFQNzJnWUUta3dDU1ZxM2JidHdo0gFWQVVfeXFMTmktdEFiQUNrNy1weFNVanJ6NTdSVHJseXN6WkxkVjBTQ0tOTXRQNndPVURtNTc5RkZmam1xTF9odGY2b2F1aDBOdWN2UDJjU3o3T016a1E?oc=5",
-      "sentiment": "positive",
-      "score": 2,
-      "topic": "原油與黃金"
-    },
-    {
-      "time": "2026-11-29T06:17:00.000Z",
-      "source": "工商時報",
-      "title": "輝達GTC、黃仁勳赴國會AI敘事本周迎新一輪大考驗- 國際",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tZXktNC1HNVppZ2FLVVBJVXRDQW1Pdzk0TXF4bGFtcV9GWXVMYnRsOWY5NVNGVFpyVlhUMDZkbHFzM3NZYkxKV25xVDhJajNDRTZoVlliQU9nYTJWN0FZ?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "AI 晶片供應鏈"
-    },
-    {
-      "time": "2026-11-29T06:10:23.000Z",
-      "source": "UDN",
-      "title": "業界盛傳蘋果將成台積電A14首發客戶 跳過A16製程直接升級",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tWm1rLWFaUlp2TlVMUFZHTm5kUzhyb19KUlkyR0xrTi1xM2U2bW1pYzdtSTFRdnFBcTY3RjJCNlJhSTBlTEdtd0F0c3p1NV9l0gFWQVVfeXFMUFdxbVlkcDZ4SjRQUWJLTnhNZHo3MTRsX3B1SE5XMFlWVlpzMkJMbzE2eUNYdTdxd21Zek9maTZZTnVpS2tCYjFFVHFhZ1Bob2RaY0hRSnc?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "AI 晶片供應鏈"
-    },
-    {
-      "time": "2026-11-29T06:07:01.000Z",
-      "source": "Yahoo新聞",
-      "title": "美國301產能過剩調查出爐：台灣關稅上限15%，不疊加最惠國稅率",
-      "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQclROZV85YlZTVVQ1NHFPbXgxTkZYdmluajlTY000SmhKMU1rbWhEbFlVZS05WnRqUEkxd2VJZU5CcURuTjQtWHJSUWh5Q1dZNm1XTmxwbTNaN3lFWnZKV3l2YXhfbDBDdGtOR2tvX3JaSTlOcWhOZVJBcm9wNmtMUXlJUlprSW1oM0EyMS03WS1FaDJkMGFlU3RhWkJ2amFVa2NSaVFzbEdPRThJQ2stampsQ0ZHNzRvLUhKZjUzVzMwU2MxZm9qUDdWREg0emtBTHhscmt5LWc3UnVJVlRHZGlORFkzX0Z0bXlpZVJIcUEzNi1UYzNUcUJETVE0MFNPbVlSWmhEZ05vcE9zMGVmZDljdFIyeFpmLVFsVGFvTUQxOWFpMmZxQXYwbllTQ3NQYmcwSl9PRGpvT3BCUUdPTXhxb3JhczBUZG1oYWI0VjJDQXFrQjhWY3pxaW8xelN0bjBtVVN1RWY1dzRCbFJfZC1jLVlnckJ4bHFCYg?oc=5",
-      "sentiment": "negative",
-      "score": -1,
-      "topic": "台海地緣政治"
-    },
-    {
-      "time": "2026-11-29T06:06:24.000Z",
-      "source": "Yahoo新聞",
-      "title": "運動鞋竟藏120克黃金！上海婦陷情網 警掀鞋墊驚見3金條",
-      "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQajRHanJPSmI4aVVyLTY3c1ZmdzhleDlpaG51d0pwcGMxc0stZkpIMDdSak5zZnFOZzFJTFJTZE5rOHdQaWxIRHZoMEZRZzdfVVN5NTZsNl9Na3NwSVlKTUJXU0ZoalY5V3I5Y2N2R2pJdWJUNXJ4cnlWYnVpQ2RqQ3BrY2l6YU1nYlhJdU5MbTVuanV1eXR2d01DZTF2REpBdGdPWG9uejlmY3I0bzFEQmN1T08xSTNoNWVEdi16X3N0Sm5oS2R6YTJMVUptRnNZOHBtT2dRa2ZVOUpkNC1TbjFpMHBiYTF5dW5POVBrU1BTSGN4MnAxYVNfc0p3aGRMOU9jdnNpSUhWbGZELUluLVlDVGlHdklROWtXYkRCMTBieDBMdHJFVVlRU203QzZ2NWVpd3BESEpTNGg5OFBmVG9JOU5vcVdoM3VYRUdQYklQeXFRU09vTlpadno5QTdYYWVB?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "原油與黃金"
-    },
-    {
-      "time": "2026-11-29T06:06:11.000Z",
-      "source": "民視財經網",
-      "title": "全球半導體市值25強出爐！台灣3大廠風光入列 「1巨頭」攻下第2名緊追輝達",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oem02eDdWWnBIcGtONEpPa2NBMk9HUFd6M05mbm9ZZHRmRVZKSW9zVnJqUFl1OW9EZ0o0NnNqVTItX0V6cjFZaTNPSmpyY19sXzBQZUQxRnRyaGI2UnpjQ3hGUFFYZw?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "AI 晶片供應鏈"
-    },
-    {
-      "time": "2026-11-29T06:05:05.000Z",
-      "source": "鉅亨網",
-      "title": "幣安即將支持港股交易",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oQ3ZpY0NtZjZZdXk0QjE4SVFIX2ZDX3lCWjhRN1NnYWl5M05wMWdtZVItYm02UHctWWp0djktQjE0Q2JxX2NfZWZOekFvblk?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "加密貨幣"
-    },
-    {
-      "time": "2026-11-29T06:05:04.000Z",
-      "source": "鉅亨網",
-      "title": "Galaxy研究主管質疑Crypto.com儲備透明度，稱其PoR近四年未更新",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mTzN5alVzRzk2blg3OThTcTdBRG5Rc19wcTRYdl82cVlDdDllVTBFSjJxelJiMndud0tEM0xyeXFDRmZxTF9zSm9RcnR0RTA?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "加密貨幣"
-    },
-    {
-      "time": "2026-11-29T06:05:00.000Z",
+      "time": "2026-11-29T16:25:00.000Z",
       "source": "BigGo 財經",
-      "title": "幣安上架逾7,000檔美股與ETF，從加密貨幣跨足24/5超級App",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02Wll5NWxnQTQ0eDJvd25UU2FJdmdyM1YwRjJIWklMWW14TGxWbklZWjNidEpPMnRvMjU2XzFSTmVPb2E0ZHZQeUFubVItLVV4ZDktVlFCUG9qMHo1ZVprWURuSjBGeEtaUi10bzRnYWZkOXMwSFk5dlFR?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "加密貨幣"
+      "title": "黃金強彈3%只是軋空非趨勢翻轉，分析師示警：喊上4,500美元還太早",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nbVBmM044NjZZcXBCT21rR1pYNUp4aFcwVDJydlkxTUo1NlBrNDZFNk9lb19fT3JSdlBTbFJEdk85WW9yRTNWWXY3ZzIyc3dIcEpGSHhBU25SbF9CTXlIdHY3cUtYMkprNUZobFU5SnI5SHB4UU5sY05B?oc=5",
+      "sentiment": "negative",
+      "score": -2,
+      "topic": "原油與黃金"
     },
     {
-      "time": "2026-11-29T06:04:08.000Z",
-      "source": "Yahoo新聞",
-      "title": "公投743萬票挺核能！彭博：台灣AI、半導體用電激增成關鍵",
-      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOX0dRdkQwWWc3Zms3WFFfcmFMMWFHcWNQQVRCVFBPSkVITW5Helc3cGVzbnpPcFdrcW1ScWY0WHlYVFllTlhCT242WENfZkVnY2tLN2hMeFh2eTNrSzh5MENnY0J5TlVfRUVHaFIwVG10YzAzeEpDZUdxeGo3ZzlwR2w4Y200QUVGTXotWktkMlZuUFlxZDZra0dSbHdpelZQSlZiQjdtZWFrY2F6Y3ZwakhRTHVTNHp4ODhGbG5Za1NqWXZ6TXQ1NFl0UHdLZnh6eDRkRHlsRGh2S21Jdmp6OEhxRThyR2hrTTluYnVnMFpLdlFVRE5YU1hyaUFVZnFmalF1N0F6NWR6b2dnSXJoRXVXSEJpQ0VKWWZxVWFza29ILVREY2psVERuLXBrZnc0LUY1cjI3bjFtQXAwaURtd2dPUS0tSHllclFkNC03TElBNGlQUngtbmpB?oc=5",
+      "time": "2026-11-29T16:24:28.000Z",
+      "source": "經濟日報",
+      "title": "主動式商品迎利多 法人喊逢低承接 | 基金天地 | 理財",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdV9jMFl5Z00xNTVydHV1Nm5qbW1UWXZJS2dUbkhlWHZRbktaWWtPUDFpU2Qyc2l3QXN6ekpIQ2ZjbGcxUS1sbjJ0amVyMjNfOHE4QWI3UE9EOUpKd19OMXRrSTA4S0t5clBLTlg5SlJTQ3M0YXlKYUR0c0RhWS0xbmpR?oc=5",
       "sentiment": "positive",
       "score": 2,
-      "topic": "AI 晶片供應鏈"
+      "topic": "台股與資金面"
     },
     {
-      "time": "2026-11-29T06:02:00.000Z",
-      "source": "世界新聞網",
-      "title": "瑞銀：中國算力大爆發 國產AI晶片市占2028年上看88％",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xRG1xdVpSN0FLdC1nM2hsZWJRVEVMYTBmcFNqQ1l2WHBqdHBvVXprdzhITkRYTDV4WTBJLVRwcGljdkhERWo0ZGNRWncxMFh0Y0dkOHlSMENsVUk4dkczZ1F30gFnQVVfeXFMUFBRckpSY0lLNDZ2NmtNZUlrWjNnc1BaQVVFalJkNkRxTGJGT3NTQ1pEUl9XQ0w3VHE0OHF4SVpwbjhKYXRLdG9YOHU3VzB6aTh3aGcyM2QwMXR4TTlBUDlCWlVuNy0wbw?oc=5",
+      "time": "2026-11-29T16:23:53.000Z",
+      "source": "經濟日報",
+      "title": "台股基金長多格局不變 分批進場",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TaUR5UVZ2UGxZNWtYWGJ3aUQxdTMwS3hNbmloakIxd0FibElpMmJnb1ljc25rMk1sajE2U01LQUZZVU1MMTF2dUc0bUlxWkZpdUZYWC1wWkRhUdIBX0FVX3lxTE1oOHY3eE5zNnBrWndtdWZLUjVkNGczamxVU0QzbDRWNUZtNmtpRm9hR1FiSlg3UlFUaExkblQzZHpvNXRMemNLWEstQVVvUlNyLWItNnFkS0U2TGdEYmhr?oc=5",
       "sentiment": "neutral",
       "score": 0,
+      "topic": "台股與資金面"
+    },
+    {
+      "time": "2026-11-29T16:23:06.000Z",
+      "source": "經濟日報",
+      "title": "台股主動式 ETF 前十強周漲14% 拚回本",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBibExaQUgtOGJqNXVxQVcwb2Q4blZTaUVuaWVEdXNPVHM3TzV3NFNSekU3cU1qSEpIX2JMclVuWkRRWlNkYU83cGVXMVB2ZEM1QTVLbkNRdWxjZ9IBX0FVX3lxTFBWOTQ1cXl4UmtIZ0FlV2RYQWx5X0VyS3Fkb2pRM05HNnhVaER2TmxoandndXRuY0JMeWprV0xrNG5rZ216TjR5d0VGdWJHN0JNdGE2MGVac1M1RmRhOUs4?oc=5",
+      "sentiment": "positive",
+      "score": 1,
+      "topic": "台股與資金面"
+    },
+    {
+      "time": "2026-11-29T16:20:07.000Z",
+      "source": "UDN",
+      "title": "「香港黃金中央清算系統」明年啟用 布局產業鏈",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PR1puRXU1T1RBcUJKS2o2RXh2OUl0SXZOdjMwTjJiYTJxWmduMHJBak1mV09Md19sUVFfUTkzckJaWHFxUjBFY2NEajN4bExo0gFWQVVfeXFMTVVlRUtpdGR5bS1saXhvRHFSd0tfSGYwd0RybGdjT21lUFhxRkMtaXRIM0g3TU40aTNKcVg4ZG1ZOW51ckQ0aFNZT1V4NXpOU3ZBM21WeHc?oc=5",
+      "sentiment": "neutral",
+      "score": 0,
+      "topic": "原油與黃金"
+    },
+    {
+      "time": "2026-11-29T16:19:47.000Z",
+      "source": "UDN",
+      "title": "川普經濟顧問：若先進AI晶片真流入中國將加強出口管制| 全球財經| 全球",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KZTlZbGhBNEJXYldLc0RDLVFCZUcwV3AxbUkwTGFWai1peXU2YW1lYl9vY0VsNjlxbHdkNXp5VkltOEhqRXVEY2x0N0MyMWtm?oc=5",
+      "sentiment": "negative",
+      "score": -1,
       "topic": "AI 晶片供應鏈"
     },
     {
-      "time": "2026-11-29T05:56:40.000Z",
-      "source": "非凡新聞台",
-      "title": "折扣難抵通膨! 黑五購物節\"網購熱 門市冷\"",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rakVUU1ZjNmo5RVBXUWYxYXRvNF9RdTMwLVZXYTM3RVVGX1oxWTU1bFhrMWthblJXaWtfUXN4T3Rua1R1WDlfa2lYY1p4eGpNeWJKOHMxNmxSZlJD?oc=5",
+      "time": "2026-11-29T16:19:32.000Z",
+      "source": "經濟日報",
+      "title": "美債明年布局轉向短中天期 貝萊德看好高利率環境仍有收益機會",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vSXlCRk5hMi1feTRhZi1KbFJTSWNhVlRWTWZyVklsS1ZVQ0IyN2xicm9OZTB0akloMDNDODF0SVY2UElKQ1dSczBJMXhPb3R2ZWh4Q2VxSVZNQdIBX0FVX3lxTE95a2VMeVNHQ0tXRWlXdE03UWhYYkxqNHVPb3BEMlhoNTJoMHFYYVpPZExReWc5QjN4NGJma0YwRDNFeWNTRkRvYWZLeFRRcjZBUmhHODhya0FXcng0UFpr?oc=5",
+      "sentiment": "positive",
+      "score": 2,
+      "topic": "利率與通膨預期"
+    },
+    {
+      "time": "2026-11-29T16:17:01.000Z",
+      "source": "Moomoo",
+      "title": "儘管需求崩盤，比特幣仍在吸收數十億美元的拋壓。 據報道，2026年礦業公司已售出近100,000 枚 BTC，價值 ...",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObDg1Q21QUGtPT2JkYTFZVXF3SUFqQjlOWGRnM3FoUURlaTlKZTE0NE9sYjl3clJOUnJNSFhfcWd3SDAxc3pVclFmZ1lEUkFTZHN1YTc5Znk0ck9DS2E0Mm5hSkRkNnJyRTBnc3R3V3B5VEx5Q2EtdVZwLW5VSS0zTnEwTlktNE10ampPMDBfb2M4NXNOQ3BLTXFyanR3Q1d1a2NOcndyRkNTOXRfQ0hIeDVLa3NrSzhFeC1nSEl2ZnhjZ3pyTUxLWjczeThEX0k?oc=5",
+      "sentiment": "negative",
+      "score": -3,
+      "topic": "加密貨幣"
+    },
+    {
+      "time": "2026-11-29T16:16:52.000Z",
+      "source": "經濟日報",
+      "title": "黃金基金 成長動能強",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnZFdSVVdXSllRdjhKVTQwYnJNbDdGMUNIVWJYNGE4N0l1d0piajFKMDczOF9SdmVNb1E3dVZ0THBkVVotUkh0QkRmX3dsQk9FSE5wWWVzbjI0Z9IBX0FVX3lxTE5MNVQwZi1Ma25Nc0tIWlJVT0oxUWxYcWRSTXZaSGdhWUh2c2VpWTlTZ1pwR3ZjelVCWlI4c0lkYmdId1A3NnZsVkpUNy04a3NhQzdnREdvZ01DRDFpS2o0?oc=5",
+      "sentiment": "positive",
+      "score": 1,
+      "topic": "利率與通膨預期"
+    },
+    {
+      "time": "2026-11-29T16:16:41.000Z",
+      "source": "ENN台灣電報",
+      "title": "美元強勢壓制 歐元下挫與黃金逼近14個月低點",
+      "link": "https://news.google.com/rss/articles/CBMiOkFVX3lxTFB5NGtCMEktVm0yV1VfZFJKc1VjemxKT2xwNUt4OHFQUWt1bGp3WGh4MTJHWllEVVAtU0E?oc=5",
       "sentiment": "neutral",
       "score": 0,
       "topic": "利率與通膨預期"
     },
     {
-      "time": "2026-11-29T05:55:10.000Z",
-      "source": "非凡新聞台",
-      "title": "台股本周拚重返4萬點歷年選後一周全上漲| 金融",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83eDNJencxYkNpb0pjOWxCUFVmNEdORU8weG9oZ2ZtVlFOODVSNEZ6UURTeUNwVjJQMHd5eC1rUVI0MUV4cVYwa284WHBvZWRnTEtyRWV3QnlVYnE3?oc=5",
+      "time": "2026-11-29T16:16:34.000Z",
+      "source": "ENN台灣電報",
+      "title": "沙烏地煉油樞紐遭無人機襲擊 國際油價盤中飆漲逾3%",
+      "link": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE9jZmFfNXNTQkp1dnozR29FeVVkNXRoTjEtVVVrSUZVVmgzcmcwdlI4UVAtUG9BZTV2c3c?oc=5",
       "sentiment": "positive",
-      "score": 1,
-      "topic": "台股與資金面"
+      "score": 3,
+      "topic": "原油與黃金"
     },
     {
-      "time": "2026-11-29T05:55:09.000Z",
-      "source": "CMoney",
-      "title": "TWA00 加權指數 - 本來賠半天，現在要賠整天了🫪😂 - 股市爆料同學會",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEZzE5b1ZCRm9wR3MtV0ZUX2kteDk1N0kwaHozRnFBbVBLb1k4NVNoWWNrZ3gySWppSV92ektNXy0yUTZZMC13ekpmUkVPZTZwUjE3TlpNX2c?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "台股與資金面"
-    },
-    {
-      "time": "2026-11-29T05:51:43.000Z",
-      "source": "pathofdemocracy.hk",
-      "title": "專欄評論：新美國關稅威脅欲加大對貿易夥伴的壓力——會否奏效？",
-      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQTXZXMll6Q2haXzFnUlJVQnU0R1VHVUtfVlJpMmQ0SXk3QmM0eWJQdTBRdldPcUVYZ0ZzaUhua0tKZjZQeFlybkV5WHByRE1mY2NXTDUwZnYtYmExT2hlUndWOVU0VkJkRzZRU2dYQjladE0wYlFyMW03YnB2Zk9ZTEo0N1VFamltNm1HMFhyUG1nVXRMR05SNFEwYlNuajVlTVVjYzV1M2ZzVWt0NUNXelhNaklCZlRKZWVyYWJFVnlRMWk3TEEwX2FOQzFaS0NLYUpkMzZjRDJZS2JFNlI5LUNrVEI2LVlCZzlvaVJtcEtwdXRpN0h2OHFDQURONGJIYUdzb0p1QjJydl9TOWFPTVVZbGdSNTNnV1lqd1UyeFpEQkV6TVhoaEpPQVpkRGVnYjl4b2p6SEtJSUttYzFzWjAwdDVDaGJMWFE?oc=5",
+      "time": "2026-11-29T16:13:00.000Z",
+      "source": "香港經濟日報HKET",
+      "title": "特朗普舊調重彈關稅政策|香港經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZ0hRbEM5ZU5iT2tVV3Z6cTcwaGdGTlRGOXhDdVZ5MU1QT3ZMcHd1bHdBV0dPX1ZXWkZENll3WWFLWXUzZzNfbDlob1daOGdJby0wTmpnbzB5QmsyVUZFTEd2Yi05elRzMUtydk9NWldZR1pLd0FZcmt6eUtPeXdIZDUzcnBIWF9Tc1k4d2ZvLTdOVFQwSTB0aUlKVF9BT2xiNG1qNk1zM2FPSGJGU2psbGlDdVN4YmlpMW1MSlg5cHZYeDRQX2o1REtKaFBIa3JXN1NoV2NR?oc=5",
       "sentiment": "negative",
       "score": -1,
       "topic": "台海地緣政治"
     },
     {
-      "time": "2026-11-29T05:50:59.000Z",
-      "source": "加密城市CryptoCity",
-      "title": "地緣風暴下，怎麼守住自己的財富？分散配置與緊急流動性成關鍵",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0TEFJWFZvNnc2R08xS3YxOGNjd3hzTjUtdHU3YzkwZWFyVHZuZGlLamJTYkN6LVkza2RqMDdkdzBYUVYtOVdXVEh0R3B6am9BbW5lN2lKUUFpaTE0VXh1MXo3SVIxVE43Um0tQTFQM2lqejlwam9jSzJn?oc=5",
+      "time": "2026-11-29T16:11:28.000Z",
+      "source": "鉅亨網",
+      "title": "明日起MSCI正式將Strategy和Metaplanet剔除出指數",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wSktqdkdEbjN2OGhzdklCY3BxM25aZUhKU1lsZFlkUG1IMDBCd3ZHMmpyN0lBaGdCVURTLVZ5S3IwdHdzQXlINGRmQ0gyRnM?oc=5",
       "sentiment": "neutral",
       "score": 0,
       "topic": "加密貨幣"
     },
     {
-      "time": "2026-11-29T05:48:47.000Z",
-      "source": "自由財經",
-      "title": "AI革命將顛覆全球資產價值！AI預言家：黃金、房地產恐失色",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56d0YwaWx5TGtsWTVIRGprZVBJWFZUVnY0c1psTndvQ2FyQ1d3T2ZYSFBNMXhlSzVTMWNaUnVXR3hmemdqbU5oUXA5azZNQXVVd3JnWTJVcG9HbDc1Y05J0gFkQVVfeXFMUHktMWhHOFpycnBxRHV6Vk56b3otNjEyRFA4YUFfZVh1TGRNc1lLcGprUVp1MVlmOHlDamNsZUdyZUw0R0doelE2d1l6QmJ0ZjZLRVhiLXEza3FsWjFpYmxCeGtWYg?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "原油與黃金"
-    },
-    {
-      "time": "2026-11-29T05:38:36.000Z",
-      "source": "車潮誌",
-      "title": "美製車零關稅何時上路？11月26日最新進度，17.5%進口關稅降幅怎麼看",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0UzBJbDJ1eVdWdFdwZTVNMjhDUlMyRXk3eHctVFdTYm9XazRJODh1eEhWQWxyVzFZZ1dBcGc1eVdPYWQxLVVxMTBoaDUzQ0FheExkQmlJYVV3NFpscXdOZnlVdVNMZ19uRDZFbDNxUWtwOUk?oc=5",
-      "sentiment": "negative",
-      "score": -2,
-      "topic": "台海地緣政治"
-    },
-    {
-      "time": "2026-11-29T05:28:17.000Z",
-      "source": "CMoney",
-      "title": "2330 台積電 - 本週台股看法！11/30～12/4 - 股市爆料同學會",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BRWFmMV9pTFlEUHd6bUltRzliUUhXSXloS3NOaFdoZWhzNTNpQW5Md05BbzhlS3piNHBzd2xsNWIwRjZmR3ZPaG9iRXpTSnNTNEhRZHczWXc?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "台股與資金面"
-    },
-    {
-      "time": "2026-11-29T05:26:18.000Z",
-      "source": "民視新聞網",
-      "title": "九合一大選後「台股準備反攻」？財經專家揭後面「3考題」：現在就算總分太早了",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MbnFnbmFnd1kxZ1V5dlR4ekF4cXhxLUR3SE1mdkxYS1lROVZQSnBTQ3ZzXzB3Sk9TUHNMeW1HenJLSDJGWHJPTDhrclNTS0JteXI1cEw1MnlINmp0ZjZoOQ?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "台股與資金面"
-    },
-    {
-      "time": "2026-11-29T05:18:39.000Z",
-      "source": "動區動趨",
-      "title": "巨鯨 4 年前質押 10,117 枚 ETH，連本帶利賣仍虧 2,500 萬美元",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd2x0TzV4c2dRN2xEaEJyMW9LLWVMdElmdUg5cXJUeDVRWk5pQ0MzYlZBeG1jZlJRN1EyZkc3OTBUeUpmMXM5amxWU3VPMHBUN2d0TEZNSDRrZzBRdjRhVjVWdjMzQVRDU2xHY1Y0VmFOZHNtOE9UZE1xVmkzUUFiM1ZfOFhkXzA?oc=5",
+      "time": "2026-11-29T16:11:28.000Z",
+      "source": "鉅亨網",
+      "title": "VeChain回應錢包應用報錯：用戶資產安全，不要重置或重新安裝應用",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NT0Qxa2JrTFJMQmxLTG9tdE9qTE8yS3JZMDJiNWlhR21wQ25VSENTRE45aDJuby0ydkdKV3Bab3k3dkRDR1llNi1Hc3RMeFE?oc=5",
       "sentiment": "neutral",
       "score": 0,
       "topic": "加密貨幣"
     },
     {
-      "time": "2026-11-29T05:17:28.000Z",
-      "source": "singtao.ca",
-      "title": "退休「黃金歲數」是幾多？ 40歲怕乾塘60歲身心透支 財力體力湊父母地獄拉鋸 網民：及時拿回人生主導權｜Juicy叮",
-      "link": "https://news.google.com/rss/articles/CBMilAVBVV95cUxOaldqc0tRRC1vX0pqd2RPeHVkb28yWTNnV2hhTU84TG4zMVBJeGJHZ1VpaWw2YTFSRDlVeHNfMUNNRlBTVmVOQU1aV2l3V1VBVnFBeVNDT2hTa011ZFNBUmlEbjhmMlhLUm5xUUk5em1sa3lJUmplQnF2azlfWWk1dUhpdnFFUC1jbGFBQTUxNzNkUDBaeXU3V0w3Wlh0Tl9Xd05PNEVieGVGZEN3ZlVkbjJ4cm5ZNlpJNmtRVnRkR00wVGt5SmxTalIzRE1aSERmSGdHVjhPTTZhSDlJVGxsTFN5b1YtRVBfR3dheDhtSUJTV1RSWlNySlN3MnlnWHRrenpncVk4VXZ5cVFpSFFPaHdsRDdGQmROcGEtczFVakRMWnJLaU5lRVJxNm9vU3JpZzg4MFluV2xld0hWa1dyMmxXVk94X1dDRzFEQWg5ZDNqMDlhaEVsU2ZJYkV3RFJoR3E5ektEMkEwd2lqWktvaS1yYmFWVktPbG1RaXhZbWkzWEFhczVfNWVTTFhXYzZyUmZGMTVwb3JuRFduRC1nYjZtX3dXbVJZcEFIQnFMYzFYN3lTVFRabVRZUWxORE9lLTJGZ3Fiem9Kb1F0QnUxSmtHZHk2Nzh4SzNmWmRxc2JxUjFVUFE5bmpLeGJQOC1XSnAyUnJzWHpBNW13QXpYeUl0RW9Lc0tUS1lkc201QnJJamZENi1OU3p0YzRrSUlxcDNnS2NxbzZqU1R0N2hXWDdTWkdaRVEzdVBfS1FIZ3ZiM1c4VmhGaGhXMHd2RzVRdGUzNEVVODg3M0pQRlc1WUxIaFlBSlV5Uk1EN3Zmdm1haHI4TWVaWm5hek9LWHJPd24xam50SG1aWVZOWFphX0RiUWXSAYoBQVVfeXFMTWluWUJhV0N4Y0xRalc4bVdKRm9PM2tfYUZXQmhJcC1FQTZ0NTJtTzlUUzJLZlNaY0ZxY0kwMEtLb2ppT2ItMWJGZHQwNldCTER5V3hHOVhpUnpabTRiX3VTR0dkNkhRTnR3aHVGOEc1bkd4a1FVbDBQR3lGNHdQYW5HcjR4NVBFSTN3?oc=5",
+      "time": "2026-11-29T16:00:00.000Z",
+      "source": "UDN",
+      "title": "台股暴漲暴跌 主動式ETF經理人兩難",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOa0pLTnl2SC1iY202eVN0VVVHZHZZU21ISV9qa2NySUxCZTREZ2FqYkdPY1hfa245SGJKVS11WG1KeWRQUEdBTldfRXo1MEEy0gFWQVVfeXFMTXdrSWF1cmxWZnk0a01rZkpqbXdQSklZZjFkRFJHTHoyZm0wdEg1SDMzczRnbFZjbk04Rk56WWZDVkU5UDlMRE1CZ1g1LVllQ1RjT21nTGc?oc=5",
       "sentiment": "neutral",
       "score": 0,
-      "topic": "原油與黃金"
+      "topic": "台股與資金面"
     },
     {
-      "time": "2026-11-29T05:12:00.000Z",
-      "source": "TVBS新聞",
-      "title": "台股選後迎反彈？投顧緊盯「2關鍵」：拚站回4萬大關",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NVEtNLTdwR0tLQV8tWW1mRWpaVDYwMk5RVFF4Z2xTWTNocy1PRDhNdmVEMTd0RnBRempmb3B6MUROTXBpMGI2SzMya3JpTEU?oc=5",
-      "sentiment": "positive",
-      "score": 1,
-      "topic": "AI 晶片供應鏈"
-    },
-    {
-      "time": "2026-11-29T05:10:03.000Z",
+      "time": "2026-11-29T15:57:36.000Z",
       "source": "中時新聞網",
-      "title": "金價跌破3500美元！深圳水貝銷量暴增50％ 週末人多到擠不進來",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10anJ5a045RnFtaWEyeDBGSy00V2FVNm1LZE8yMlNTLXdLQ294N3lXeXdETmhma0RMTXRSNUctMUNmUFdERllocjNrdjJYd0xlMWstY1VMQmhkUEliMGNDT3pSTl9hYzRjUDFpYTlB?oc=5",
-      "sentiment": "negative",
-      "score": -2,
+      "title": "選後行情來了？台股歷史勝率飆7成達人揭還有3道關卡要闖- 財經",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VN2pDYUpGYkI4bG5wT3RTRzNvaVVENm84eFJEcUZCUEJCUVIzVEgwN0RJeTU4OVVCSzg1cXg4OFEzS3VMOHF4R0RhQkxHX3dXZ1E2R21wYndmdlhFV0pET2xYbzNTbmc4T2tGS0pn?oc=5",
+      "sentiment": "neutral",
+      "score": 0,
+      "topic": "台股與資金面"
+    },
+    {
+      "time": "2026-11-29T15:51:03.000Z",
+      "source": "UDN",
+      "title": "輝達、亞馬遜年底盛會登場 都首度把AI資安列入議題 零壹、華經等衝鋒",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03SFFqaGRBRlJPU0FaLVNHd2xkaTZkLVc2OUIyUWFUTlJjTkdDODRqQmJRc1dOelRJZzR0TG1VbENxeElhdzZ1NzNNX3V2bzNX0gFWQVVfeXFMUENNTjZ4YlhFVWg5ZGtRNl9Md1pJNTM3Vy1nLU0xSFEwNEhBSWZpZldIbTU4bUpGUmdpUXVJN1dxOUE4bURUY2x6M01tQmQ0MmJENXdXOVE?oc=5",
+      "sentiment": "neutral",
+      "score": 0,
+      "topic": "AI 晶片供應鏈"
+    },
+    {
+      "time": "2026-11-29T15:48:32.000Z",
+      "source": "聚財網",
+      "title": "輝達、特斯拉、蘋果、台積電全都歸零？AI信仰下的投資悖論！",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmWTNRR1pJdWcyRlk4eEZGdzl4dzBHRnFpdTkxd1pBaHVXTHZMcUJDV3g2WldBaGxoLV8yUEk4a1VaeXUyMEY2ai1ucmI?oc=5",
+      "sentiment": "neutral",
+      "score": 0,
+      "topic": "AI 晶片供應鏈"
+    },
+    {
+      "time": "2026-11-29T15:48:12.000Z",
+      "source": "Yahoo新聞",
+      "title": "彭博追查輝達GB300流入中國 技嘉急發重訊",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPOFF3enlWc1Q4eUY1NktNbjNHbXZ0VkF4clhHRlJlUmVuZDJGNzlKNm1aZTdXdzctTy1TbGtVT2NieTN1V1Y0eHNVc3p5VGpwb0h1NmNaVWw3ZTZEaEVyRExvVWduYnF2V1NoeUhfSGdGbDI0NUpWeERla3FjMHNvY3NJUjN0NVh0STRFT2pqUVh2VHBUbHFZd00wamV1RDFVc0x6a0JiZXpCeWd5ZFJQT0lSb0dXaS1rVFI2WVBaNnB5R1dzYjBuUmF0VXlZZ2NZTTVqR0dQWU9abFpTbEEwVUl1dzlBQUttWHRoajJIZE1uZHlIdzRLV3dxR0o0TEZyX0h3UzF1RDFTZVpuM2tWWDlwM1RrN3RTUjdF?oc=5",
+      "sentiment": "neutral",
+      "score": 0,
+      "topic": "AI 晶片供應鏈"
+    },
+    {
+      "time": "2026-11-29T15:30:00.000Z",
+      "source": "TradingView",
+      "title": "过去24小时全网合约爆仓2.46亿美元，多空双爆",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1STGVzRWRQZkxaTmpqdjA1bnZaWEdBZzAycDBnWWRjMFNVaGdwZGZmekNIa2F6SFNxU0NnQ2RoV2Nnb1h5eDhOQmF4Q09YS0E3Ujh6MDlMRUJVODQxOFdJYnloZjlQdw?oc=5",
+      "sentiment": "neutral",
+      "score": 0,
+      "topic": "加密貨幣"
+    },
+    {
+      "time": "2026-11-29T15:23:51.000Z",
+      "source": "世界新聞網",
+      "title": "彭博追查Nvidia GB300流入中國 技嘉：流程合法合規",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UZDJudnY5dVNzcHFSbmZ5VXBwS2tKRHBwSnpON19rWXdNYWRyVVVHYUVEQktpRWlVRUVmWHpHalg1dWl0MGVVWnZTR1hTWS1QWUVDRW9JVzR4N1BtaEZMOENfSU80SjDSAWdBVV95cUxOVGQybnZ2OXVTc3BxUm5meVVwcEtrSkRwcEp6Tjdfa1l3TWFkclVVR2FFREJLaUVpVUVFZlh6R2pYNXVpdDBlVVp2U0dYU1ktUFlFQ0VvSVc0eDdQbWhGTDhDX0lPNEow?oc=5",
+      "sentiment": "neutral",
+      "score": 0,
+      "topic": "AI 晶片供應鏈"
+    },
+    {
+      "time": "2026-11-29T15:21:53.000Z",
+      "source": "民視財經網",
+      "title": "產能爭議未解加上伊朗戰火！OPEC+傳首季維持產量不變",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84YjlNMWRleGdSU05zVlRLWDUyTlR4QUdQZVZTamR1RDlYSEtFZXJqNDdXYVg0dHZRNlpBQTZyLXBDdVFmVUM4RGZEZlBxMl9DMnhtY2J3OW0xRkFOaWxYeW1jdjVydw?oc=5",
+      "sentiment": "neutral",
+      "score": 0,
       "topic": "原油與黃金"
     },
     {
-      "time": "2026-11-29T04:59:46.000Z",
-      "source": "動區動趨",
-      "title": "預測市場 Kalshi 轉攻小企業：關稅、極端天氣與停電等避險合約，已數百家企業使用",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWENvNXVadDZTSWw0VUpOZEZhQ0h4MzlQX3R4NC0tUi1ka1hKcFBZVEh1RzRRWFBtTFZRWUg1WUVRQkhMal9vN0Q0MnhuOC02bGQwME9za2RucTlqSGhvdGF3bEJQcUNVX3htYWxWTlJZS1VJUDhEcWdWSWp6cHVXTzg5allhRk11YVhtbXQxbWxSMTVf?oc=5",
-      "sentiment": "negative",
-      "score": -1,
+      "time": "2026-11-29T15:17:15.000Z",
+      "source": "美股放大鏡",
+      "title": "標題 : AI股領軍反彈、英偉達暴漲逾30％！美推高達20%進口關稅陰影下，全球股市仍周線上揚",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTWR4VDBHVWY5bXEyX3JaYll5anU2ZDZkSVpkektfT3lxX2lLWDJkQWxaSTM1SmZRaHZnVW5DUUtRbGZoVnk4TmlVNnNKVnNEOFlVQVo1MUlGWHc1NU5seVBKLXRsd25IZ250b1dXZER2aDlzQ1RFV3hvNl9RdXF3QXhjOUdxTklxLWtnZGg2ZUFBN2Za?oc=5",
+      "sentiment": "positive",
+      "score": 3,
       "topic": "台海地緣政治"
     },
     {
-      "time": "2026-11-29T04:58:00.000Z",
-      "source": "新華報導",
-      "title": "國際金銀價格強勢反彈 黃金每盎司逼近3650美元、白銀漲逾8%",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CQ2N6TVNOQVlER1VzdFgyOVp6Z0VmUEtqaU9DQnNCQXNZZXo2QVkwZmxNYTJNT1E4NHlUbllzLVFrSDlheXA3VkJaTGh0dkhWWjFPbHo0LVJNNWhM?oc=5",
-      "sentiment": "positive",
-      "score": 4,
-      "topic": "原油與黃金"
-    },
-    {
-      "time": "2026-11-29T04:57:34.000Z",
-      "source": "TradingView",
-      "title": "台股大怒神後進入築底期 緊盯MSCI、非農、外資動向三大關鍵",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RZEllOFFGa0ZZVnkwcG5aV1M1SG5kRXNGZEU1SFRUQXh4QktOVW9RVjViSUo5a3ZDUXd5bVZaa1NiVzJZZV9wVlZHV21hN2doOThycE9xY1lsclRYMWloWWNuQms?oc=5",
+      "time": "2026-11-29T15:16:47.000Z",
+      "source": "鉅亨網",
+      "title": "遭外媒點名GB300流入中國 技嘉重訊澄清去年底銷往馬來西亞且合法合規",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZV25zbXRxbnk5YUdpTGx1SzhTaEhacThsS0xXRmRkbExxZGIxXzRnTS1xLW94dmFjRVBESm1uYVNDR3pQZDkxR2dkaDBPbE0?oc=5",
       "sentiment": "neutral",
       "score": 0,
+      "topic": "AI 晶片供應鏈"
+    },
+    {
+      "time": "2026-11-29T15:12:44.000Z",
+      "source": "TradingView",
+      "title": "1700枚ETH从Tornado Cash提出后转入多签钱包",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80SE1od2pCSnVjai1aNlNwWW1SMnJkUDEtOElYcTJGeXQ0enJhLUFXcGVxOVNwMXBWZEJNX2s1dzRoaUN4WUFOeVM2SXE2MGdmaGw2RWhCeGJ6UjZKUm4tUVBSU3gyZw?oc=5",
+      "sentiment": "neutral",
+      "score": 0,
+      "topic": "加密貨幣"
+    },
+    {
+      "time": "2026-11-29T15:10:01.000Z",
+      "source": "Business Insider Taiwan",
+      "title": "法國興業銀行表示股市要到 3 月才會迎來持續上漲 同時分享 2 項可進行的聰明交易",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PVmNjclZacnhKejBid0tfRzNKQnBuYU1OcGFkNVhrVUdUVjUyQ3JJUDNfdUxRa01HUFZjQmlCbTNNX0wtN2VnVUNBVks1RW03TnNxVVFWSQ?oc=5",
+      "sentiment": "positive",
+      "score": 1,
       "topic": "利率與通膨預期"
     },
     {
-      "time": "2026-11-29T04:54:07.000Z",
+      "time": "2026-11-29T15:03:14.000Z",
+      "source": "TradingView",
+      "title": "Sui比特币借贷协议Hashi上线首周存入超1000枚BTC",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9udFRuLUlaUXZXeDNDYmRqWXlMR25xeFZpM0xmLXBoNkxhSFpUUnVxUDVteUo4bEJBaXMwZWpGb2gzOXVZMmlJcmZJRkVLbV84N3lzSk41Y2NWeW5BVkd4eXA4enJudw?oc=5",
+      "sentiment": "neutral",
+      "score": 0,
+      "topic": "加密貨幣"
+    },
+    {
+      "time": "2026-11-29T14:55:00.000Z",
+      "source": "BigGo 財經",
+      "title": "比特幣第五次減半倒數500天，但確切日期仍是估算",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zUFFPSmF2dUh2QTZqclpzUUdUQm94V2VSTERzcjVfUG1DLTYxYVRyR2hZZzVlVkZZRE54RXduQzJmdmdoU3ZPb2RqVkR3aG5NVHNPcC02X0NwMTNXakItXzVZVU54LWpiTUVJUTI4MGZpR3lfbThEb2Vn?oc=5",
+      "sentiment": "neutral",
+      "score": 0,
+      "topic": "加密貨幣"
+    },
+    {
+      "time": "2026-11-29T14:48:54.000Z",
       "source": "Moomoo",
       "title": "BTCUSD BTC/USD價格、走勢、市值和最新消息",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nVGxidzRFalhoNWZMZHprSjhac1FPTUZFUkJpY0RHLUNsTGJzMWtxU3JOUWJ6WXEzbkZIbERRUGVISHNwNXFJcXltM01wOENySWd4UnFLVQ?oc=5",
@@ -459,175 +375,247 @@
       "topic": "加密貨幣"
     },
     {
-      "time": "2026-11-29T04:48:00.000Z",
-      "source": "TVBS新聞",
-      "title": "輝達AI伺服器怎流入中國？美媒揭可能手段：竊賊扮卡車司機到倉庫冒領",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BUTNQZEpPREhZQkR4Z3VRNTJ5clFhTkZwSlVncllzUGdkTmJ4SXZTUGhDN3E5YUZiMWlWUy0yR1Q0Z0d1bEVWNlp4VENOX28?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "AI 晶片供應鏈"
+      "time": "2026-11-29T14:32:06.000Z",
+      "source": "遠見雜誌",
+      "title": "台海戰爭一旦爆發，澎湖金門馬祖注定守不住？專家剖析「離島」真正戰略角色",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBreGgwdWpaME9panZydDBpd3pOeWs1Qjdwczg2cTlkSjV0cWNUNURsQS0zQ1QwZXFnTGdiNXpYTXlZRU8xZzdsOUt0aHI2UQ?oc=5",
+      "sentiment": "negative",
+      "score": -2,
+      "topic": "台海地緣政治"
     },
     {
-      "time": "2026-11-29T04:43:19.000Z",
-      "source": "CMoney",
-      "title": "TWA00 加權指數- 《盤面背後的訊號》為什麼主力偏偏在「年線門口」踩煞車？ - 股市爆料同學會",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EZEJsbUZfd3BRMjhzaFlKbVRvM2FXMXJCWUp6NzJTdzBqVHRMNFhRTlFXLWJXcWlVSlhKdzJWajhlMVg2WmVfRjBEaW5yWEwzLVVrVE1SaGc?oc=5",
+      "time": "2026-11-29T14:25:00.000Z",
+      "source": "BigGo 財經",
+      "title": "美國麻州擬全面禁用加密貨幣ATM，1月5日大限進入倒數",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sV2ZzZXYxVEItYU5GX2M2RFhnSXRiQnNnLVJrTkYxcXRvWUdjRGs0UnlfX1FvQkRwMGs3YTNKRHBfWXJzc1lEUFdac3Z1dVdzZmtrNTRkb3I2eUdxa1FKak8yNG0tcVEtMFFIai1McGtneURaTi1fc0xB?oc=5",
+      "sentiment": "neutral",
+      "score": 0,
+      "topic": "加密貨幣"
+    },
+    {
+      "time": "2026-11-29T14:23:46.000Z",
+      "source": "TradingView",
+      "title": "某巨鲸从BitGo买入79.83枚BTC，价值约474万美元",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PVmk0WUVRSDUxZVZTRnJvYmRTaFNfQkNia3JDdTBnUTl5bjNaRVBDb1JQd1EyTW9jWG9OdTZwUXFQZEVjNTNOd3MzWUNTMXcxbmc4dDdxTlRteEpsMTNoSF9hUWFCQQ?oc=5",
+      "sentiment": "neutral",
+      "score": 0,
+      "topic": "加密貨幣"
+    },
+    {
+      "time": "2026-11-29T14:23:29.000Z",
+      "source": "中時新聞網",
+      "title": "外資今年大賣台股3.5兆！阮慕驊曝台積電、0050占9成：留意2008劇本",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWZ1A1eEVDTDlXUmg2dENCVkw5ZGhjU0lXa1dCaVJVbVRKRTQ5QnhnTmpwbTlwMFZhR2pCR19JV2dQS0RvWVZOTnpROVJKYUx2MzZuRUZ0RzdjYTQwekE3Qy16NEt6NUtfVlptd1pB?oc=5",
       "sentiment": "neutral",
       "score": 0,
       "topic": "台股與資金面"
     },
     {
-      "time": "2026-11-29T04:34:03.000Z",
-      "source": "鉅亨號",
-      "title": "AI算力晶片產業鏈全景分析報告",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5WbWxHc1RHMlNiVzdGYWRaYnBicG9RM2pOTDRkRUlrVm1LU2Q0ZWpkWmNCSzRMS0ZfclU2bGxaYUIzOTJtVi15MA?oc=5",
+      "time": "2026-11-29T14:14:56.000Z",
+      "source": "CMoney",
+      "title": "TWA00 加權指數 - 炒股王整體算選贏了，明天開始要往上走了嗎？！ - 股市爆料同學會",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41Y1pUOFFnUndwS0Q0c0pYYVFDeE9HY2laQTRTUFN5Vk8zcW1BdUYwWFNDWGhpQWdjQklhQ0FlNDBzYlBxeVlINTBmRjMyME5pRTBKUFVtY1Y?oc=5",
       "sentiment": "neutral",
       "score": 0,
-      "topic": "AI 晶片供應鏈"
+      "topic": "台股與資金面"
     },
     {
-      "time": "2026-11-29T04:32:00.000Z",
-      "source": "知新聞",
-      "title": "晶片、中國、間諜：重返輝達難消國安疑慮 黃仁勳12/1赴國會說明",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lQ1cxekR3MEd1bmlhOTVvNEZGMV9TSmVwWUxwVllJNF9SMFEwVk5RbnVqYTR4bWlIOUNPTy1pMVFFQkZqSWoyTHpFclE3TkpHcWFnVkIzU3BzRkJiakt4azJ0dldiQnVCUkllelhUZw?oc=5",
-      "sentiment": "negative",
-      "score": -1,
-      "topic": "AI 晶片供應鏈"
-    },
-    {
-      "time": "2026-11-29T04:27:56.000Z",
-      "source": "自由時報",
-      "title": "3度參選賣房、賣黃金狂燒4千萬 童小芸「本命區」議員終翻身",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zaG4xVS13X2lDbGhIT2piMXBnMjhGRE1PUVRmSUdNMlJSMHp1ZWdaX01OMWl2MzNidnVXeVEyMGpnX2xFLUNvWW1EMnBxMmxCUE53SHdhYUxwNnlrNno4elNBMjdEeVRTSGfSAW9BVV95cUxQWFlVakJsVnhrRmVaLVVLOURPRVltbkl5ZjhrMUQwQ2hBUzczMHZwR3lEWURtSUxRRUZVLW5xM29wWmc5TTZtSXR5ZG1iajdOMkdzcmN6WVlTWjA3Y2F2dXVrWnpReHdKc2xaUUlUMlU?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "原油與黃金"
-    },
-    {
-      "time": "2026-11-29T04:24:58.000Z",
-      "source": "天天上新聞",
-      "title": "比特幣挖礦難度上調7.61% 全網算力年減8%、礦工收益壓力擴大",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBeC1FdlRiaGEycHJabDBSWjBiRzhKazJHcjdHY1lsSU5MQ3g0ZmN3bVhKNHEyRkJ1OUxXMXd4eDA3cXltU284cHFRSm15S2c?oc=5",
+      "time": "2026-11-29T14:05:05.000Z",
+      "source": "鉅亨網",
+      "title": "分析：長期持有者比特幣流入CEX激增，同期機構也正在「退場」",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wRFVLYm9ZdzZnRUJBT2hKeDA4VllEX3JvWk1YbUR3dWxEQ1k4ZmdGTklZQWZOMU1QTmlwLXlaTmdXNnhDUGdQSjdyWkhGQm8?oc=5",
       "sentiment": "positive",
-      "score": 1,
+      "score": 2,
       "topic": "加密貨幣"
     },
     {
-      "time": "2026-11-29T04:22:07.000Z",
-      "source": "Yahoo新聞",
-      "title": "陸網瘋傳兜售輝達B300！一台開價近億元 比美國貴逾5倍",
-      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOT3ZTcUd6UG5ESkZNdnRFSERRdWtJN2o2S0tRLVE3TXNmTVVQY1NMX2JYVGV6NDEwSmtHT0dfTlM4TDdnTXVTMmtDNkJYZHJPWEd2c0hHT3NsczQxVjZqaTZJNnVRNndoSTNSYW45WFNFb3dBc050UnZUc0syQ2xjeHBsa1BBUmdzUUlsYXY0SGFla2R5ekV1SWlTYnM2ckZxMmNrZkxlcEtqb2pfN1ZvR2NVTnREd3oxTkJCMGNsUU5WZlp6Q2JtZTZfVUFMMFNZdWpiWFU2R2pHbW9QMzBwU1dyVkVaMzlYSGt6QkYzaWhBRlBZOUcxT1hTN0htUEJVc1VyWVpEODV2cHZ4cmtrUXdHWUR4Y3ZWbHdBcjFMWUtxQlQtSEdNME8teTZmeHJtTFcwTUtIVGtzY1V0V0RFd1BoRlJFRnlzVks3VA?oc=5",
+      "time": "2026-11-29T14:05:05.000Z",
+      "source": "鉅亨網",
+      "title": "Blockstream聯創駁斥「密碼學崩潰」論：P≠NP問題不會動搖比特幣安全基礎",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXRHlyN0R5VmdMR3pETHhqNl9DcTRFTkNldklySGtDTzdhblNXSWIxVDBMc0tLWGRsZEV2b1V4dXFhV0x3NVQ2bXJzcFA4cms?oc=5",
       "sentiment": "neutral",
       "score": 0,
-      "topic": "AI 晶片供應鏈"
+      "topic": "加密貨幣"
     },
     {
-      "time": "2026-11-29T04:21:03.000Z",
-      "source": "群益期貨",
-      "title": "韓國房貸利率升至近15年高位，浮息爲何漲得更快？",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVW5mWFZLTmZ2R0xvMHRzbmd1b2Q5cDk1V3pTS3daemlJVFB1dWJfcXlENzZvZVVqbHhtbXFTcUFFZF9iTE1vNG9HUUJWUGE4amlfVmJ1cFd3cXZxZFhKX3NHVzRJdkctMXl1Tk03NDFzU1Z1S1BpaFBlRXJMOEtFLXRFNGxFZjZPUFFEWjNoWDJhUG5yZi1WSFR3clR5UTdu?oc=5",
+      "time": "2026-11-29T14:05:04.000Z",
+      "source": "鉅亨網",
+      "title": "比特幣短時突破6萬美元，近1小時漲1.2%",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zMXdLRnhyTjJsQVh0RGRGMVRhRmJScVJ3QU45ZHhqMFJCY3dwcDZFQ1ctSEp1V0JKZWgxUmtOMHNvdHdTbmU5UndmZw?oc=5",
       "sentiment": "positive",
-      "score": 1,
+      "score": 2,
+      "topic": "加密貨幣"
+    },
+    {
+      "time": "2026-11-29T14:05:03.000Z",
+      "source": "鉅亨網",
+      "title": "GMGN娛樂打狗局圓滿收官，0xKeyNG以99%的殖利率奪冠",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4T3o2N08xSWVONDl1c1hJRDEwbXlGMXpOenhyZFE5UGliS0JEXzRZZmdiY0ZSNHFtSzRwSjBFbnNicGg3eFNUVWNaWQ?oc=5",
+      "sentiment": "neutral",
+      "score": 0,
       "topic": "利率與通膨預期"
     },
     {
-      "time": "2026-11-29T04:16:11.000Z",
-      "source": "Yahoo股市",
-      "title": "一個月跌掉1萬點！台股選後將變盤？ 專家示警：仍需經歷「這3大考驗」",
-      "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOZWJWMDdDZU1oQzJ2dnBTVFdyTTVfTnJSU21NU3M3RS1FRldvX05ZdGI4eXdVUE4zcGo2NDloekVKbTRMUHJKdjYtaFY2anJybGNoMUFNeWg3SzBJSlVyMkVYLWdGRFA3b2tnYUt6N1VQWDIwNUQ1eGk3elVRVHBUekJCYkVpVWJRUnFqSi1Qb2JKT3Q2THhPblotNG00ekNkT0RseUxRTFpZY1ZjM0dlWlhBd3VwcjIwTlNCbkNoc0pUbFZ5N0I1RV9aQmNfMmJUR3ltRWRqZF8zUTUzQndqSkZDd0h5ZTN4Y29wVV9leVcxTGN2YS1YOHo3UElzQ0dfTkdsbGEwcjZQZWMxY1FzRnRmQ1EyZzNYd0RfNG1TRVhfVndMQjN1WTF1ejF6MVFIWEpoYUtCbTVQRmwwOU96a1duVnpjZUx0a1ktT0lPeDV2ejRCY3R3QlBGUzktSUdjVE1Fc09PelV3NlppYjRMOFdlMjNwa3R1NXBoRHg5UUJRdko0N0hhX2xjQ2FUYmM?oc=5",
+      "time": "2026-11-29T14:02:35.000Z",
+      "source": "LINE TODAY",
+      "title": "【美國】產能過剩 301 調查結果出爐！14 個經濟體面臨 15%～35% 不等關稅 | 財經Ｍ平方短評",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WT1FCbDZLQnBLUmtZaDhUclpQUDRueVAyUE9EQ2pDZ05odXd3SUlNNnI0Y25kc25xVEZZRHB0RXltQU5oOTJ4RFdzYmRyMkxFNHlaSWxuSWJ3WmlreWdSRmstX204LUhYVkRFYzhEMjVQdw?oc=5",
       "sentiment": "negative",
-      "score": -3,
+      "score": -1,
+      "topic": "台海地緣政治"
+    },
+    {
+      "time": "2026-11-29T14:01:47.000Z",
+      "source": "民視財經網",
+      "title": "美股波動加劇！市場緊盯非農就業數據與聯準會升息動向",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JQlJRQUJHdC1QaXdUeDZMSG9xMXBNalVOUmVIVmRiZk5wSjJ4aXlPRWx4OUpIeXlrV0hWSldaSXQ4NTR1SUdnNDc0OGpMUU1jdXZWN2htdk10bnBkSGZXQmFHdTQ4dw?oc=5",
+      "sentiment": "negative",
+      "score": -1,
+      "topic": "利率與通膨預期"
+    },
+    {
+      "time": "2026-11-29T14:01:03.000Z",
+      "source": "自由財經",
+      "title": "2度背棄台灣！「非洲牛仔褲之都」瀕臨崩潰 掀關廠失業潮慘況曝",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UVkNjVG95cXh6V0IxcDVCYlVaUmdlWXZHUVoyNG9jOFRoc1g1UEs1UW11LXJXNUppNXh3YUJFWU1ieXl6UUJCbFI0TlFfXzFSMXFnc1RDZ0JwQmhBczFiQ0tRT2XSAWRBVV95cUxNVFZDY1RveXF4eldCMXA1QmJVWlJnZVl2R1FaMjRvYzhUaHNYNVBLNVFtdS1yVzVKaTV4d2FCRVlNYnl5elFCQmxSNE5RX18xUjFxZ3NUQ2dCcEJoQXMxYkNLUU9l?oc=5",
+      "sentiment": "neutral",
+      "score": 0,
+      "topic": "台海地緣政治"
+    },
+    {
+      "time": "2026-11-29T14:00:55.000Z",
+      "source": "TradingView",
+      "title": "波動的股市將面臨就業數據和利率預期這兩大考驗",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rNWhTdTI1WmFuYndDeGwtVF85R2s2OHFqRUd5TVpBRGExQUd6Q1pmbFVQZTRoUjVNQnBXQWQtSlNpcGliWTRlMnVLVy1jQkFuSkJjT2RZUk5Kal8xN3ViNy11RjVSUFByX0MwTXdBenpTbTd1a2E0?oc=5",
+      "sentiment": "neutral",
+      "score": 0,
+      "topic": "利率與通膨預期"
+    },
+    {
+      "time": "2026-11-29T14:00:00.000Z",
+      "source": "鏡週刊Mirror Media",
+      "title": "台股上下沖洗歷經大選後 明開盤前3風險",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkMTRoSmZMZjJsUEIwMXF6dFJSZ21KQWtrY0puRTlQNnNEdUpxWEdtQ3V5cFpjb3NLTTdEdUxxSGZIUWxKQWQwVHctVzhzdGpkNVAtbGd4a1NhLVh4?oc=5",
+      "sentiment": "negative",
+      "score": -1,
+      "topic": "利率與通膨預期"
+    },
+    {
+      "time": "2026-11-29T13:58:15.000Z",
+      "source": "鉅亨網",
+      "title": "〈熱門股〉南亞搭上國安列車起飛 外資連5賣仍周漲17%",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50T2J1ZHVJVldBcnJHSC0xbUpnOVJXU0dzdkVSZWhadlNBTnRaMkVBblRwR290ZTQ0aVY1R0Z3aEFmMHZWTHR3Y0p2WXR5S1U?oc=5",
+      "sentiment": "positive",
+      "score": 1,
       "topic": "台股與資金面"
     },
     {
-      "time": "2026-11-29T04:10:54.000Z",
-      "source": "Substack",
-      "title": "KP@FOMOSoc",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hdmdqcU1PTnRzQUEwWmpoZUJPOTRva0U3cXF4TWx6MTdFOW1ET2tacWR2WWZycWRlczcwM1hQMkhQTEd3YWdwYVB5WGVkY0M2UU9FZ0Fmdk5TZw?oc=5",
+      "time": "2026-11-29T13:50:03.000Z",
+      "source": "鉅亨網",
+      "title": "本週操盤筆記：美國非農就業報告、黃仁勳聽證會、邁威爾財報",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41T2NpR2hqWnNyT2lLeDFqQ2tDTm5zazNwalh1WVRIVlZWckdzTWtiVzRzLW5PWi1rb0w0cWpBNlNsSmFDbnA3Y2JPTHp0X1E?oc=5",
       "sentiment": "neutral",
       "score": 0,
-      "topic": "AI 晶片供應鏈"
+      "topic": "利率與通膨預期"
     },
     {
-      "time": "2026-11-29T04:05:08.000Z",
-      "source": "鉅亨網",
-      "title": "韓國加密貨幣帳戶突破1100萬",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlYnd5Sjl1QU1vUlZadkViRHhDbHU1T1loRk9ybzNkOVpoR2RDa1FyNXNFY194eGhJTnIzRmVKUjVKTkYxMjl1TE12ejBxOFU?oc=5",
-      "sentiment": "positive",
-      "score": 1,
-      "topic": "加密貨幣"
-    },
-    {
-      "time": "2026-11-29T04:05:07.000Z",
-      "source": "鉅亨網",
-      "title": "「華爾街狼王」個人財富5年縮水1400億",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QdnEwaDZBQ09TRjE3amMtT0hmSGlNQUdaVHFIVEthRzJBOXpVREk5bTNERFhidDVmRHRJbWNuekpacnZJX0lYVGU3SmZaN1k?oc=5",
+      "time": "2026-11-29T13:50:00.000Z",
+      "source": "Yahoo股市",
+      "title": "記憶體齊揚！三大法人進貨「這2檔」2萬張 投64.49億元連3週進場南亞科",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNbXlhQTlGbW5mNkZSQUVaaFNPc2xwMlQ4Qk1OU2VHakNValJnUVk0RzRSek04bjd1cHNISmZKa1R3cUxzYjlvUmNKMHpmUW1hZnF3ZmVZbXVXaFdLQ0dhWVRqTGYxNmFxUWdtSnpXcmV3QkdPV1FMWU5ZQjdyc2lpcjNvMmVETkFDWS03Ym03OEtSUm85VnBkMTh0UUpzTHBOMUNKSUFkR19nd0ZCR2hEOUZVZFpZUlRfUEZEdkhSU0x6MjVWLTZ0bTBDU3BaMjVhMEwwckRrXzZzMUs3bTFDTDZLQTFCVFE3S3JDS0Ntd3pYUm1JU0VNYXVrM3dUZjREbTZhXzFZNXNWUXkxTkY3aURSdm9sbnlsTE1FaXJpcTd3Z2tqR0E?oc=5",
       "sentiment": "neutral",
       "score": 0,
-      "topic": "加密貨幣"
+      "topic": "台股與資金面"
     },
     {
-      "time": "2026-11-29T04:05:06.000Z",
-      "source": "鉅亨網",
-      "title": "拉脫維亞央行反對比特幣儲備計劃，對代幣化持謹慎態度",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HUF9YSzQ3SndVUnRlWVhxckhSX3BDQU83VGpobFBUb2pMa3paa2ZaRUxSdElUVkFRTGdRRm94VDF1cEt2b0ZoY0t5WjZuNnc?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "加密貨幣"
-    },
-    {
-      "time": "2026-11-29T04:05:06.000Z",
-      "source": "鉅亨網",
-      "title": "資料：股票在美國家庭金融資產中佔比已超40%，創70年來新高",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxMFN6QUhDODhEanZFbjk3SldRRzI5cUlzbTlvV2k2a1BiTWJuUGpvNEtDRXVza2FCdGFfM0t1djkxTUN6YWhLU2xFNFVZTGM?oc=5",
-      "sentiment": "positive",
-      "score": 2,
-      "topic": "加密貨幣"
-    },
-    {
-      "time": "2026-11-29T04:05:05.000Z",
-      "source": "鉅亨網",
-      "title": "一新地址從Binance提出5000枚ZEC，約362萬美元",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuOWQ0ZmpHU2hHaWhqR2dIcTlVX0NxUllpSFVVbnZLQTctZHFCaVpZcmMyNjlCcTZCMnI0MTcxWEtvc1BIM3B6cU5ibkRfRjA?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "加密貨幣"
-    },
-    {
-      "time": "2026-11-29T04:05:05.000Z",
-      "source": "鉅亨網",
-      "title": "韓國央行：半導體紅利將從明年開始支撐內需",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qY1FzWG10aGdlenZ6Y0lQc1ZGWDE3QnZCSk1hZHhUTHVvZ1pybDVzOXh5NGdXRFBwU3pwbS1kSzFXOTBpYW1YeWpFUmJVdTQ?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "加密貨幣"
-    },
-    {
-      "time": "2026-11-29T04:03:25.000Z",
-      "source": "PANews",
-      "title": "專訪比特幣基金經理：熊市或持續數年，但市場需求依舊強勁",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb3R5U3JGV3RNN2x0anM5U0NRdER3WUFYVjByQU9vVVhickZmcW5DeE8weHMzajZ6MS1ZYTJNSEd3VUFjeVZ3Sk4tQ3dCOUJ2TFFVdGI4alZna0VVVmpIOVpQb3NiMVItelp6WjRSel9vLVdKQ0hrTGZ0cXdFdUNsRHhjTDlLQQ?oc=5",
-      "sentiment": "positive",
-      "score": 2,
-      "topic": "加密貨幣"
-    },
-    {
-      "time": "2026-11-29T04:00:00.000Z",
-      "source": "民報",
-      "title": "DRAM漲價恐提前反轉 為何阿里巴巴、騰訊成變數？",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpV0VTNzhmOE9QZ1EwZWFodHhLcmhnNEE0NzE2c05TaXZkZF9Fb0VuZ05Tb1k4cFpSYnh0NUJabmVzLUE4Rmw3QjZpRU1IeFlGZVVudHNBS0ZfbmVFUEN1cnZ1Uzk?oc=5",
-      "sentiment": "neutral",
-      "score": 0,
-      "topic": "AI 晶片供應鏈"
-    },
-    {
-      "time": "2026-11-29T03:58:20.000Z",
-      "source": "星島頭條",
-      "title": "金價連跌三個月創逾一年低位 水貝商戶：銷量增50%人多到擠不入",
-      "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQeDNhdVNobXljbll2SnFkeHVNcXRTMFdNV3VQS043VmVBTFN0aGpxTnl6U1BBa3BDdURhRHZDOFkzUENjTmJQX2pTbEo3bFdRR2FGS0NWVFg3cmNDLVFJVzN1Z2tCb2EyM29WV0ZDc050aHVGMWdzQTRTVTY4Tkh3MkpURWl3SDZnVWJFdUQ1TGdDd2JDaXQyQzBwNHdRckhGSUpSZzBZclB2OXpsd0x4VXo0a1NRNDhyLXBjLWlMVnlIeVRMMUVGbHhlTV9jSzhIdnc4OUpseUM2ZDJfRExNcGpHVGdSZmxhVjZOUDczamY0aFdYam9kaTR6ZjktYThkZElfQTVJMmk3UUlUZ2d3UlFaXy1XOWJtOF9RVGdtSW00S242cHljZ00tYjF5VGxFbnktS2xIaVBKbGFBUTMtMzktdVlmZjBfSTJYZ1hfRHFvekxBdDVUM21wV0NyV2RVZVZ6TVB2MUdpWGJ0TmlTbkZoNmwzbWNHaERzNV9yWFBBSG5qR3owbENpcE9wamJoOGV5Sm4wRl8tNjQ?oc=5",
+      "time": "2026-11-29T13:46:11.000Z",
+      "source": "自由時報",
+      "title": "降低對中國依賴！歐盟擬收緊電池廢料出口管制",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iS3pKR25NUndCZEVlSWRMY2lqcFRTX2ZmUlJsX0JTWEpXdTNJTnpVQ0lEZzk5czJFM09fbWRCZDI2R0Q5RzJfbDIteVZlLXJrQW5QMzRWSGY?oc=5",
       "sentiment": "negative",
       "score": -1,
-      "topic": "原油與黃金"
+      "topic": "台海地緣政治"
+    },
+    {
+      "time": "2026-11-29T13:40:53.000Z",
+      "source": "TradingView",
+      "title": "数据：AguilaTrades平仓BTC空单后开多1250枚",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9va2xmd0s0eXdoUVBYdUh4ZWZ4TTloZk5qMXM0MWctUWhNdS0zQVhqTTRyczJmVWIwSzFMS3hLcFd1UnNERC1XS0dRQnhqVVdFMy03S3RQRUxPQmJPQlFVYTNrOFFQQQ?oc=5",
+      "sentiment": "neutral",
+      "score": 0,
+      "topic": "加密貨幣"
+    },
+    {
+      "time": "2026-11-29T13:38:18.000Z",
+      "source": "Moomoo",
+      "title": "Saylor發帖展示比特幣買入記錄，或暗示Strategy將增持",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRVWFyVndCbldqbzVGWnlmR0JvM3NROWtoeXBGTml6OEx6MGhDRVVZNGVsWkdWUGNOMUc3c3llZHRpZ2dmUlhYTmxFSEVQUXZVeHFBYWxwUklHQ2dR?oc=5",
+      "sentiment": "neutral",
+      "score": 0,
+      "topic": "加密貨幣"
+    },
+    {
+      "time": "2026-11-29T13:35:00.000Z",
+      "source": "BigGo 財經",
+      "title": "SharpLink 執行長Chalom 看多：Anthropic 首次公開募股資金排擠結束後，以太幣與比特幣將迎來反彈",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHSmRsN3VKTTdDOXQ1WVhHY0g5TTlIaGFZek9yME9od2ltLU11TFYtRDRNRUJ4d2lMUFB5aTdDVkhva2FERnFHTDYwaVg3ZE9mc3BWcHVvNjNXcTdOWllTelhFTXhUbE5MeEZmYmNmbmJpZTRFTWJkeFhn?oc=5",
+      "sentiment": "positive",
+      "score": 3,
+      "topic": "加密貨幣"
+    },
+    {
+      "time": "2026-11-29T13:32:57.000Z",
+      "source": "TradingView",
+      "title": "Michael Saylor再次发布比特币Tracker，或暗示继续增持BTC",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PbXFPUzRld1VhQ1p6WkJDTEhSenlqREd6ZkpOOUdHdzlRaGZ0SzE0NW51R2I1SzM3cGZteFpIOGlIV0lBU191a08xdUNrbkd1VzJiM3RNVmZMeWlwT1VHdWRSTEp0dw?oc=5",
+      "sentiment": "neutral",
+      "score": 0,
+      "topic": "加密貨幣"
+    },
+    {
+      "time": "2026-11-29T13:29:25.000Z",
+      "source": "CMoney",
+      "title": "TWA00 加權指數 - 怎麼了？ - 股市爆料同學會",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFZk5hMW5DWTJPdl9Sc2dSZjFsYTFTSVRVRTNvVFNBc1Q4bldfcEtSUDM3NkRIYmhZeDVobTBjRklpMTVSRy0xYl9KVUdBQ0ZfRHBmN1BxcFQ?oc=5",
+      "sentiment": "neutral",
+      "score": 0,
+      "topic": "台股與資金面"
+    },
+    {
+      "time": "2026-11-29T13:28:49.000Z",
+      "source": "TradingView",
+      "title": "Strive CEO再次发图暗示或于下周披露BTC增持数据",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhdWJjTmFyOW5IV21Pc0laVHRzY1pURTQ0ZFBGdVJhV3pIZnljdDdyZTJtWjNaVVpIaVdINVJtb19fb1hvQ2sxYWFlS1ViWThfbjlGYWtJc0tfZm9qZUdsMmVYa0k1Zw?oc=5",
+      "sentiment": "neutral",
+      "score": 0,
+      "topic": "加密貨幣"
+    },
+    {
+      "time": "2026-11-29T13:27:00.000Z",
+      "source": "TradingView",
+      "title": "分析师：比特币交易所流入量激增，长期持有者与机构投资者或在离场",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95MkZKREZ2NmJCOUNDQm5oMkhiUmNyYmtSbGlqVXlFWXdxdWlpT0tNSDlWZ19TV2dJUnBwYU5hU0VsbHEyTTBzQWtxX1N4RF9FcFhDazdvTDlmWktfR09SQTdYN0pRQQ?oc=5",
+      "sentiment": "positive",
+      "score": 2,
+      "topic": "加密貨幣"
+    },
+    {
+      "time": "2026-11-29T13:21:48.000Z",
+      "source": "Yahoo新聞",
+      "title": "台股12月吹響反攻號角？專家提醒觀察4指標 點名22檔強股",
+      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNYzdHeUNRdkl2eVE4V0k0cG83UmZQUWJ0MnhsVzd0SzNLQW1BOHg3RUU1aG9lMVBwc0Q1dktPeUlJLVdCalJhOVpiTDBKcjd6YTVBR1JMVERqNFBLdXpuZUhSQVBqQllfd0hxQjBsYWZwQkJDWEkwMGUwekJoSkJQMHMyWHdPV2FnekRSZW5iZjZrSWF6YkVPSVczN0pDYmxhWlpBb2c0U1hkNEVUZWtyRmd6bzhSRnhWTFp1VWYxZ2hvTmhrMzNmRTY3WDFsZ0o3NXNCZ1lsR1d5U3VKanVxLTc4WU9sNzhMWmt2YXlyMFVDR1hES0RUWmFMOVB1YUZPMmpFVG9XMXc1c2o3bWtkZ0NaRjV4ZXhPSUlWNW0tRi1yWk5pbEpINEduSVR6TnFaSEhmMjZvYmpiUHVyQlVzQ2x2RU1EemNvYU53WUdaa0xSZWdDZU1KZVl0aGNmUVFScHlmRw?oc=5",
+      "sentiment": "neutral",
+      "score": 0,
+      "topic": "台股與資金面"
+    },
+    {
+      "time": "2026-11-29T13:10:00.000Z",
+      "source": "FTNN新聞",
+      "title": "布局雙巨頭搶進AI生態系！權王回神單周強漲180元 外資喊明年營收飆逾4成",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93RUYtMVVRMFRZUGVpeWV4OXNISEFrVHBKak5VQTJQUG50RndKQWlkUmZuc2lYMDI0RHBaUWFSNDJhQjVxZk9OUnY3MA?oc=5",
+      "sentiment": "positive",
+      "score": 2,
+      "topic": "AI 晶片供應鏈"
     }
   ]
 }
